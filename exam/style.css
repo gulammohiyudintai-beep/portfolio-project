@@ -1,0 +1,174 @@
+.header-main{
+            border: 1px solid black;
+            height: 350px ;
+            width: 80%;
+            display: flex; 
+            margin: auto;
+            background-image: url("https://png.pngtree.com/thumb_back/fw800/background/20230802/pngtree-a-panorama-of-an-urban-metropolis-at-dusk-image_12977275.jpg");
+            background-repeat: no-repeat;
+           background-size: cover;
+            background-position-y:-350px ;
+        }
+        .image{
+           
+            height: 350px;
+            width: 100%;
+        }
+        .header{
+            height: 80px;
+           
+            width: 100%;
+            align-items: center;
+           display: flex;
+            justify-content: space-between;
+            background-color:rgba(0, 0, 0, 0.484);
+            
+        }
+        .header h1{
+            font-size: 25px;
+            color: rgb(252, 245, 245);
+            margin-left: 15%;
+        }
+        .btn{
+            display: flex;
+            gap: 30px;
+            margin-right: 15%;
+            font-size: 20px;
+        }
+        .header p{
+          display: flex;
+            gap: 20px;
+            
+            color: aliceblue;
+        }
+        .text{
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            margin-top: 5%;
+            color: rgb(255, 255, 255);
+        }
+        .first-sec h1{
+            display: flex;
+            justify-content: center;
+            text-decoration: underline;
+        }
+        .box-main{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 20px;
+            justify-content: space-between;
+            margin: auto;
+        }
+        .box{
+            height: 50px;
+            width: 280px;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            font-weight:bold ;
+            font-size: 20px;
+            
+            background-color: rgb(231, 230, 232);
+        }
+         .box-main-2{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 2%;
+            justify-content: space-between;
+            margin: auto;
+        }
+
+
+        .sec-main h1{
+            display: flex;
+            justify-content: center;
+            text-decoration: underline;
+        }
+        .image-main{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 20px;
+            justify-content: space-between;
+            margin: auto;
+        }
+        .img{
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            font-weight:bold ;
+            font-size: 20px;
+            
+            background-color: rgb(231, 230, 232);
+        }
+         .image-main-2{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 2%;
+            justify-content: space-between;
+            margin: auto;
+        }
+
+
+        /* third */
+        .third-main h1{
+            display: flex;
+            justify-content: center;
+            text-decoration: underline;
+        }
+        .box2-main{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 20px;
+            justify-content: space-between;
+            margin: auto;
+        }
+        .box2{
+            height: 170px;
+            width: 280px;
+            display: flex;
+            flex-direction: column;
+            border: 7px solid rgb(241, 240, 240);
+        }
+        .box2-main-2{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding-top: 2%;
+            justify-content: space-between;
+            margin: auto;
+
+        }
+        .box2 li{
+            list-style: none;
+            
+        }
+        .text-2{
+            margin-left: 10px;
+        }
+        .box2 h2 {
+            color: #004a93;
+        }
+
+        .footer{
+            background-color: #1f2e3d;
+            width: 80%;
+            margin: auto;
+            margin-top: 20px;
+            font-size: 20px;
+            display: flex;justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+        .footer h3 {
+            color: white;
+        }
+        
+        
+
+q1
